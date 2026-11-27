@@ -1,0 +1,36 @@
+# Python environments, caches, and compiled files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets and editor/OS files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# User-provided data can contain sensitive health information
+data/raw/*
+!data/raw/.gitkeep
+
+# Reproducible pipeline outputs; keep empty directories in the repository
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+reports/summary.json
+reports/model_comparison.csv
+
+# Notebook-generated state
+.ipynb_checkpoints/

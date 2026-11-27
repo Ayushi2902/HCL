@@ -1,0 +1,28 @@
+data:
+  source: synthetic
+  path: data/raw/sleep.csv
+  synthetic:
+    users: 30
+    nights_per_user: 60
+    start_date: "2024-01-01"
+    anomaly_rate: 0.08
+    random_state: 42
+preprocessing:
+  imputation: median
+  cap_outliers: true
+anomaly:
+  duration_min_hours: 6.0
+  duration_max_hours: 9.0
+  efficiency_min: 85.0
+  bedtime_variability_max_minutes: 90.0
+  latency_max_minutes: 30.0
+  heart_rate_min: 40
+  heart_rate_max: 100
+  contamination: 0.08
+  random_state: 42
+  methods: [isolation_forest, local_outlier_factor, one_class_svm, dbscan]
+paths:
+  processed: data/processed
+  figures: reports/figures
+  models: models
+  reports: reports
